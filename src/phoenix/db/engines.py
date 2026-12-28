@@ -9,8 +9,8 @@ from typing import Any, Callable, Literal, Mapping, Optional
 from urllib.parse import urlencode
 
 import aiosqlite
+import meteorjson
 import numpy as np
-import orjson
 import sqlean
 from sqlalchemy import URL, NullPool, event, make_url
 from sqlalchemy.engine import Connection as SAConnection
@@ -517,7 +517,7 @@ def aio_postgresql_engine(
 
 
 def _dumps(obj: Any) -> str:
-    return orjson.dumps(obj, default=_default).decode()
+    return meteorjson.dumps(obj, default=_default).decode()
 
 
 def _default(obj: Any) -> Any:
