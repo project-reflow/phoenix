@@ -471,9 +471,13 @@ exclude-newer-package = { arize-phoenix-client = "2099-12-31T00:00:00Z", arize-p
 # capped `python-dotenv` below the `>=1.1.0` fastmcp requires. Overriding is safe
 # because phoenix uses litellm purely as a client library and never reaches the
 # code paths those bounds guard.
+#
+# realtime (harbor -> supabase -> realtime, evals only) caps `websockets<16`,
+# which holds back security fixes. vercel caps `websockets<17`.
 override-dependencies = [
   "openai>=3.1.0,<4",
   "python-dotenv>=1.1.0",
+  "websockets>=16.1,<17",
 ]
 
 [tool.uv.workspace]
