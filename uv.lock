@@ -549,7 +549,6 @@ container = [
     { name = "modal" },
     { name = "openai" },
     { name = "prometheus-client" },
-    { name = "py-grpc-prometheus" },
     { name = "strawberry-graphql", extra = ["opentelemetry"] },
     { name = "types-aiobotocore-bedrock-runtime" },
     { name = "uvloop", marker = "sys_platform != 'win32'" },
@@ -628,7 +627,6 @@ dev = [
     { name = "prometheus-client" },
     { name = "psutil" },
     { name = "psycopg", extra = ["binary"] },
-    { name = "py-grpc-prometheus" },
     { name = "pyarrow-stubs" },
     { name = "pydantic" },
     { name = "pyjwt" },
@@ -731,7 +729,6 @@ requires-dist = [
     { name = "prometheus-client" },
     { name = "prometheus-client", marker = "extra == 'container'" },
     { name = "psutil" },
-    { name = "py-grpc-prometheus", marker = "extra == 'container'" },
     { name = "pyarrow" },
     { name = "pydantic", specifier = ">=2.1.0" },
     { name = "pydantic-ai-slim", extras = ["anthropic", "bedrock", "google", "mcp", "openai", "ui"], specifier = ">=2.53.0,<3" },
@@ -812,7 +809,6 @@ dev = [
     { name = "prometheus-client" },
     { name = "psutil" },
     { name = "psycopg", extras = ["binary"] },
-    { name = "py-grpc-prometheus" },
     { name = "pyarrow-stubs" },
     { name = "pydantic", specifier = ">=1.0,!=2.0.*,<3" },
     { name = "pyjwt" },
@@ -6046,20 +6042,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/da/9f/abfd2959e9261dd5217ca8551d4de211ca6ab26fe9b72cf44731ff6c4442/pure_eval-0.2.4.tar.gz", hash = "sha256:260c2774686e651b79f8b8e7fc9d80b3599ea6a66334b47d5f4abb69fc2c0ea1", size = 20563, upload-time = "2026-09-10T21:41:22.836Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/6d/18/83376915176eb058cb86470eb7396388a13350b09a8f233a79303bbcbc5b/pure_eval-0.2.4-py3-none-any.whl", hash = "sha256:96cae060a313cfaad51bb761278bfb0e62dc0248d9315a81173752dc546cd37a", size = 11893, upload-time = "2026-09-10T21:41:21.532Z" },
-]
-
-[[package]]
-name = "py-grpc-prometheus"
-version = "0.8.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "grpcio" },
-    { name = "prometheus-client" },
-    { name = "setuptools" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/33/d8/038f4774d761380663c6755dcd01ae983d93944bd4916af27bd009a2aadc/py_grpc_prometheus-0.8.0.tar.gz", hash = "sha256:364311dc88aaf4e74f8664e7f2bb8471f1822fd082e0aac174f72d35213bba6a", size = 11468, upload-time = "2024-02-29T06:40:19.902Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/7e/e6/73d00f9553db1447c95a5b589b73e8efde891ef4c314536dcca4c4c747eb/py_grpc_prometheus-0.8.0-py3-none-any.whl", hash = "sha256:358d3418e85a1967cccca51090ef6c204bc3fcc0ace7bf7704cbc0d9a2b4edc7", size = 12229, upload-time = "2024-02-29T06:40:18.09Z" },
 ]
 
 [[package]]
