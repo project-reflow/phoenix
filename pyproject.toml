@@ -132,7 +132,6 @@ dev = [
   "prometheus_client",
   "psutil",
   "psycopg[binary]",
-  "py-grpc-prometheus",
   "pyarrow-stubs",
   "pydantic>=1.0,!=2.0.*,<3",
   "mcp>=1.26.0",
@@ -219,7 +218,6 @@ container = [
   "openai>=3.1.0,<4",
   "azure-identity>=1.18.0",  # MSAL-backed in-memory token cache for ManagedIdentityCredential
   "aiohttp",  # used by azure-identity via azure.core.pipeline.transport
-  "py-grpc-prometheus",
   "strawberry-graphql[opentelemetry]==0.341.2",
   "uvloop; platform_system != 'Windows'",
   "aioboto3",
@@ -357,7 +355,6 @@ module = [
   "pyarrow",
   "sqlean",
   "grpc.*",
-  "py_grpc_prometheus.*",
   "pypistats",
   "pystache",
   "authlib.*",
